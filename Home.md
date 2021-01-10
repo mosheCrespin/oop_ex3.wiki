@@ -10,9 +10,10 @@ there are 6 graphs used for this compareation, the comparation using in 3 diffre
 
 * the `shortestPath(src, dest)` method, this method using in Dijkstra's algorithm.
 
-# *check proof:*
+# *outputs:*
 
-in this paragraph we wiil show the output of the methods, we will show it for you to know that we are not liers.
+in this paragraph we wiil show the outputs of the methods, see that there is no diffrencess in the results betwenn java, python and networkX. 
+![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/10_nodes_with_80_edges_given_pos.PNG) ![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/10_nodes_with_80_edges_random_pos.PNG)
 
 ## *graph with 10 nodes and 80 edges:*
 >
