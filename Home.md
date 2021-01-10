@@ -10,7 +10,7 @@ there are 6 graphs used for this compareation, the comparation using in 3 diffre
 
 * the `shortestPath(src, dest)` method, this method using in Dijkstra's algorithm.
 
-# check proof
+# *check proof:*
 
 in this paragraph we wiil show the output of the methods, we will show it for you to know that we are not liers.
 
