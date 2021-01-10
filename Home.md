@@ -1,6 +1,6 @@
 welcome to our first python project.
 this project is used for an implementation of a directed (positive) Weighted Graph in python language.
-in this wiki we will expend about the compareation of the run-time complexity of this project, with a similar project written in Java (ex2) and with [networkX](https://networkx.org/)library.
+in this wiki we will expend about the compareation of the run-time complexity of this project, with a similar project written in Java (ex2) and with [networkX](https://networkx.org/) library.
 
 ## *info about the compareation:*
 there are 6 graphs used for this compareation, the comparation using in 3 diffrent methods:
