@@ -15,28 +15,52 @@ there are 6 graphs used for this compareation, the comparation using in 3 diffre
 in this paragraph we wiil show the output of the methods, we will show it for you to know that we are not liers.
 
 ## graph with 10 nodes and 80 edges
-![s](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_10v80e%20python%20nx.jpg)
-![d](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_10v800e%20java.jpg)
+>
+>
+> ![s](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_10v80e%20python%20nx.jpg)
+>
+> ![d](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_10v800e%20java.jpg)
+>
+>
 
 ## graph with 100 nodes and 800 edges:
-![d](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_100v800e%20python%20nx.jpg)
-![s](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_100v800e%20java.jpg)
+>
+> ![d](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_100v800e%20python%20nx.jpg)
+>
+> ![s](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_100v800e%20java.jpg)
+>
+>
 
 ## graph with 1000 nodes and 8000 edges:
-![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_1000v8000e%20python%20nx.jpg)
-![d](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_1000v8000e%20java.jpg)
+>
+> ![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_1000v8000e%20python%20nx.jpg)
+>
+> ![d](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_1000v8000e%20java.jpg)
+>
 
 ## graph with 10000 nodes and 80000 edges:
-![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_10000v80000e%20python%20nx.jpg)
-![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_10000v80000e%20java.jpg)
+>
+> ![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_10000v80000e%20python%20nx.jpg)
+>
+> ![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_10000v80000e%20java.jpg)
+>
+>
 
 ## graph with 20,000 nodes and 160,000 edges:
-![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_20000v160000e%20python%20nx.jpg)
-![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_20000v160000e%20java.jpg)
+>
+> ![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_20000v160000e%20python%20nx.jpg)
+>
+> ![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_20000v160000e%20java.jpg)
+>
+>
 
 ## graph with 30,000 nodes and 240,000 edges:
-![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_30000v240000e%20python%20nx.jpg)
-![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_30000v240000ejava.jpg)
+>
+> ![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_30000v240000e%20python%20nx.jpg)
+>
+> ![](https://github.com/mosheCrespin/oop_ex3/blob/master/src/tests/Compare_img/outputs/output_30000v240000ejava.jpg)
+>
+>
 
 # run time:
 
